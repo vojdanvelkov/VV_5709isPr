@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ComputerStoreApiEF.BLL/ComputerStoreApiEF.BLL.csproj" />
+  <Project Path="ComputerStoreApiEF.DAL/ComputerStoreApiEF.DAL.csproj" />
+  <Project Path="ComputerStoreApiEF.Tests/ComputerStoreApiEF.Tests.csproj" />
+  <Project Path="ComputerStoreApiEF/ComputerStoreApiEF.Api.csproj" />
+</Solution>

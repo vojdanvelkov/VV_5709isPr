@@ -1,0 +1,6 @@
+@ComputerStoreApiEF_HostAddress = http://localhost:5077
+
+GET {{ComputerStoreApiEF_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
